@@ -63,7 +63,7 @@ export const TaskForm = ({ isOpen, initialData, onClose, onSubmit }) => {
               autoFocus
               value={form.title}
               onChange={(e) => setForm({ ...form, title: e.target.value })}
-              placeholder="Ej: Ir al gimnasio o revisar stock"
+              placeholder="Ej: Supermercado, gimnasio..."
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-900 outline-none focus:border-emerald-500 focus:bg-white dark:border-slate-700 dark:bg-slate-800 dark:text-white"
             />
           </div>
